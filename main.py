@@ -10,3 +10,6 @@ class PayPal(Payment):
 class BankTransfer(Payment):
     def process_payment(self):
         print("Processing payment through Bank Transfer")
+payments = [CreditCard(), PayPal(), BankTransfer()]
+for payment in payments:
+    payment.process_payment()
